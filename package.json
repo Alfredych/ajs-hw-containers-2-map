@@ -41,5 +41,6 @@
   "bugs": {
     "url": "https://github.com/Alfredych/ajs-hw-test-ci/issues"
   },
-  "homepage": "https://github.com/Alfredych/ajs-hw-test-ci#readme"
+  "homepage": "https://github.com/Alfredych/ajs-hw-test-ci#readme",
+  "keywords": []
 }
